@@ -1,7 +1,7 @@
 # 21. A second front end in Angular
 
 - Date: 2026-10-21
-- Status: Accepted
+- Status: Superseded by 0024
 
 ## Context
 Angular is widely used in French companies; it builds on classes, generics, async code and dependency injection.
