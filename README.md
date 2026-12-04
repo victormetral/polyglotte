@@ -78,6 +78,7 @@ journal.md       practice log
 | 03 | Arithmetic operators | 4 languages · React · algo 03 · Linux | [v0.3.0](https://github.com/victormetral/polyglotte/releases/tag/v0.3.0) |
 | 04 | Comparison operators | 4 languages · React · algo 04 · Linux | [v0.4.0](https://github.com/victormetral/polyglotte/releases/tag/v0.4.0) |
 | 05 | Conditions + review | 4 languages · React · algo 05 · Linux | [v0.5.0](https://github.com/victormetral/polyglotte/releases/tag/v0.5.0) |
+| 06 | Strings | 4 languages · React · Angular · algo 06 · Linux · SQL | [v0.6.0](https://github.com/victormetral/polyglotte/releases/tag/v0.6.0) |
 
 ## 🎹 Method
 

@@ -21,7 +21,7 @@
 | 05 | Conditions + review | Leap year | Conditional rendering | Permissions and users | — |
 | 06 | Strings | Palindrome | Formatting text | Processes | PostgreSQL in Docker, `psql`, `SELECT` |
 | 07 | Functions | Algo 03 variants as functions | Components and props | Packages, environment variables | `WHERE`, `ORDER BY`, `LIMIT` |
-| 08 | Tests + CI | Testing the variants | Vitest + Testing Library | Bash scripts + ShellCheck | `INSERT`, `UPDATE`, `DELETE` |
+| 08 | Tests + CI | Testing the variants | Vitest + Testing Library | Bash scripts + ShellCheck (Linux 03–04 rewritten as scripts) | `INSERT`, `UPDATE`, `DELETE` |
 | 09 | Arrays and lists | Reversing a list | Rendering lists | Pipes and filters | Aggregates (`COUNT`, `SUM`, `AVG`) |
 | 10 | Loops + review | Maximum, sum 1 to n | State and events | Loops in Bash | `GROUP BY`, `HAVING` |
 | 11 | Objects, dictionaries, maps | Counting occurrences | Object state | SSH and keys | `JOIN` |

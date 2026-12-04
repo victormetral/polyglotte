@@ -12,7 +12,8 @@
 | 2026-10-21 | 03 | Closing: Linux 03, ROADMAP, ADRs, licence | Linux | Bash arithmetic is integers only; `printf "%02d"` comes from C; `>` overwrites, `>>` appends |
 | 2026-11-03 | 04 | Comparison operators + algo 04 + React etude 04 + Linux 04 | TS · PHP · Java · Python · React · Linux | Always `===`; Java `==` compares references, use `.equals()`; Python `is` checks identity; React renders nothing for `true`; in Bash, exit code 0 means true |
 | 2026-11-09 | 05 | Conditions + algo 05 + React etude 05 + Linux 05 + first review | TS · PHP · Java · Python · React · Linux | `switch` falls through without `break`; PHP `match` and Java switch expressions are safer; React renders `0` with `&&`; root ignores file permissions |
+| 2026-12-04 | 06 | Strings + algo 06 (palindrome) + React and Angular etudes 06 + Linux 06 + SQL 06; Angular etudes 01–05 caught up | TS · PHP · Java · Python · React · Angular · Linux · SQL | `strlen` counts bytes, Python `len` counts characters; Angular renders `true` and `@if` has no `0` pitfall; SIGTERM before SIGKILL; no row order without `ORDER BY` |
 
 ## Next session
 
-- Session 06 on every voice: strings and regular expressions
+- Session 07 on every voice: functions (scale 07, algo 07, React and Angular etudes 07, Linux 07, SQL 07: `WHERE`, `ORDER BY`, `LIMIT`)
