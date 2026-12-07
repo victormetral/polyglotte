@@ -11,4 +11,3 @@ function formatDuration(int $totalSeconds): string
 
 echo formatDuration(185) . PHP_EOL;
 echo formatDuration(42) . PHP_EOL;
-echo formatDuration("185") . PHP_EOL;
